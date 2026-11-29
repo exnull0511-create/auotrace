@@ -1,5 +1,7 @@
 name: health
 # 収集の健康チェックとダッシュボード用データの作成（tools/health.py）。異常は Issue で知らせ、オッズ監視が止まっていれば起動する。
+# 起動のしかけは3重: ①点検が終わったら25分待って自分で次を起動（オッズ監視や予約実行が止まっても見張りは途切れない）
+# ②開催中はオッズ監視からも30分ごとに起動 ③予備の予約実行。新しい回が来たら待っている古い回は取り消される。
 on:
   schedule:
     - cron: "7,37 * * * *"   # 0分・30分ちょうどは混んで飛ばされやすいのでずらす。開催中はオッズ監視からも30分ごとに起動される
@@ -17,7 +19,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
@@ -26,3 +28,10 @@ jobs:
       - run: python3 tools/health.py --data data
       - if: always()
         run: bash tools/data_branch.sh push "health"
+      - name: 25分後に次の見張りを自分で起動
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          sleep 1500
+          gh api -X POST "repos/${{ github.repository }}/actions/workflows/health.yml/dispatches" -f ref=main
