@@ -1,1 +1,1 @@
-{"updated_at": "2026-12-06T16:37:55+09:00", "state": "handover", "watching": [{"race": "伊勢崎12R", "close": "16:58"}], "next": [{"race": "伊勢崎12R", "close": "16:58"}, {"race": "飯塚1R", "close": "20:17"}, {"race": "飯塚2R", "close": "20:45"}], "stat": {"ok": 150}}
+{"updated_at": "2026-12-06T16:48:37+09:00", "state": "watching", "watching": [{"race": "伊勢崎12R", "close": "16:58"}], "next": [{"race": "伊勢崎12R", "close": "16:58"}, {"race": "飯塚1R", "close": "20:17"}, {"race": "飯塚2R", "close": "20:45"}], "stat": {"ok": 3}}
