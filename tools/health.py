@@ -13,7 +13,8 @@
   2. オッズ監視が固まっていないか（状態ファイルが45分以上更新なし）→ 止めて起動し直す
   3. オッズの記録が60分以上止まっていないか（開催中のみ）
   4. 前日のオッズ記録の取りこぼし（締切3分以内の記録があるレースが9割未満）
-  5. 毎朝の収集で前日のレース結果が保存されたか → 9:00を過ぎて無く、収集が動いていなければ起動
+  5. 毎朝の収集で前日のレース結果が保存されたか → 1:10を過ぎて無く、収集が動いていなければ黙って起動。
+     9:00を過ぎてもまだ無いときだけ異常として知らせる（0:40の定期実行はGitHub側で抜けたり遅れたりすることが多いため）
   6. 収集・オッズ監視・過去分の取り込みの直近の失敗
 """
 import argparse
@@ -366,10 +367,15 @@ def main():
             miss = [rid.split("_", 1)[1] for rid in yids if rid.split("_", 1)[1] not in have]
             problems.append(f"前日のオッズ記録の取りこぼし: 締切3分以内の記録があるのは{c['near']}/{c['races']}レース" +
                             (f"（記録なしの例 {'、'.join(miss[:6])}）" if miss else ""))
-    elif yids and hm >= "09:00":
+    elif yids and hm >= "01:10":
+        # 0:40の定期実行はGitHub側で起動されない夜が多い（2026-11〜12月）。
+        # そこで1:10からは、前日分が無くて収集が動いていなければ黙って起動する。知らせるのは9:00を過ぎてもまだ無いときだけ。
         col_active = [r for r in W["collect.yml"] if r["status"] in ACTIVE]
-        problems.append(f"毎朝の収集で前日（{yday}）のレース結果が保存されていない" + ("（収集は実行中）" if col_active else "（自動で起動した）"))
-        if not col_active:
+        if hm >= "09:00":
+            problems.append(f"毎朝の収集で前日（{yday}）のレース結果が保存されていない" + ("（収集は実行中）" if col_active else "（自動で起動した）"))
+        # 9:00前は、50分以内に起動した収集があれば重ねて起動しない（結果の掲載待ちで何度も起動しないため）
+        col_recent = [r for r in W["collect.yml"] if (now - jst(r["created_at"])).total_seconds() < 50 * 60]
+        if not col_active and (hm >= "09:00" or not col_recent):
             act("毎朝の収集を起動", lambda: api("/actions/workflows/collect.yml/dispatches", "POST", {"ref": "main"}))
 
     # 6. 直近の失敗
