@@ -1534,3 +1534,4 @@
 {"checked_at": "2026-12-19T04:14:53+09:00", "ok": true, "problems": [], "notes": ["前日 2026-12-18: 20レース中 締切3分以内の記録20・直前判定20"], "actions": []}
 {"checked_at": "2026-12-19T04:40:22+09:00", "ok": true, "problems": [], "notes": ["前日 2026-12-18: 20レース中 締切3分以内の記録20・直前判定20"], "actions": []}
 {"checked_at": "2026-12-19T05:31:30+09:00", "ok": false, "problems": ["毎朝の収集の直近の実行が失敗（12/19 05:00） https://github.com/exnull0511-create/auotrace/actions/runs/50377176722"], "notes": ["前日 2026-12-18: 20レース中 締切3分以内の記録20・直前判定20"], "actions": []}
+{"checked_at": "2026-12-19T05:57:02+09:00", "ok": false, "problems": ["毎朝の収集の直近の実行が失敗（12/19 05:00） https://github.com/exnull0511-create/auotrace/actions/runs/50377176722"], "notes": ["前日 2026-12-18: 20レース中 締切3分以内の記録20・直前判定20"], "actions": []}
