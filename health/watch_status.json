@@ -1,1 +1,1 @@
-{"updated_at": "2026-12-19T13:46:43+09:00", "state": "watching", "watching": [{"race": "山陽7R", "close": "13:44"}, {"race": "山陽8R", "close": "14:16"}], "next": [{"race": "山陽7R", "close": "13:44"}, {"race": "山陽8R", "close": "14:16"}, {"race": "山陽9R", "close": "14:51"}], "stat": {"ok": 116}}
+{"updated_at": "2026-12-19T13:56:51+09:00", "state": "watching", "watching": [{"race": "山陽8R", "close": "14:16"}, {"race": "山陽9R", "close": "14:51"}], "next": [{"race": "山陽8R", "close": "14:16"}, {"race": "山陽9R", "close": "14:51"}, {"race": "山陽10R", "close": "15:26"}], "stat": {"ok": 120}}
