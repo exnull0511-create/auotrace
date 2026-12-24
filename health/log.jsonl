@@ -1870,3 +1870,4 @@
 {"checked_at": "2026-12-25T00:40:38+09:00", "ok": true, "problems": [], "notes": [], "actions": []}
 {"checked_at": "2026-12-25T01:06:16+09:00", "ok": true, "problems": [], "notes": [], "actions": []}
 {"checked_at": "2026-12-25T01:30:28+09:00", "ok": true, "problems": [], "notes": [], "actions": ["毎朝の収集を起動"]}
+{"checked_at": "2026-12-25T01:56:01+09:00", "ok": true, "problems": [], "notes": ["前日 2026-12-24: 21レース中 締切3分以内の記録21・直前判定21"], "actions": []}
