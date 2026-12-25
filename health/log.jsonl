@@ -1925,3 +1925,4 @@
 {"checked_at": "2026-12-25T23:59:13+09:00", "ok": true, "problems": [], "notes": ["最新のオッズ記録: 23:41（18分前）", "前日 2026-12-24: 21レース中 締切3分以内の記録21・直前判定21"], "actions": []}
 {"checked_at": "2026-12-26T00:25:06+09:00", "ok": true, "problems": [], "notes": [], "actions": []}
 {"checked_at": "2026-12-26T00:50:40+09:00", "ok": true, "problems": [], "notes": [], "actions": []}
+{"checked_at": "2026-12-26T01:16:12+09:00", "ok": true, "problems": [], "notes": [], "actions": ["毎朝の収集を起動"]}
