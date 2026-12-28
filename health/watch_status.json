@@ -1,1 +1,1 @@
-{"updated_at": "2026-12-28T15:13:41+09:00", "state": "watching", "watching": [{"race": "川口9R", "close": "15:16"}, {"race": "川口10R", "close": "15:58"}], "next": [{"race": "川口9R", "close": "15:16"}, {"race": "川口10R", "close": "15:58"}, {"race": "川口11R", "close": "16:43"}], "stat": {"ok": 124}}
+{"updated_at": "2026-12-28T15:23:57+09:00", "state": "watching", "watching": [{"race": "川口10R", "close": "15:58"}], "next": [{"race": "川口10R", "close": "15:58"}, {"race": "川口11R", "close": "16:43"}, {"race": "川口12R", "close": "17:28"}], "stat": {"ok": 133}}
