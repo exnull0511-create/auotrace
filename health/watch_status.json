@@ -1,1 +1,1 @@
-{"updated_at": "2026-12-28T23:54:03+09:00", "state": "standby", "watching": [], "next": [], "stat": {"ok": 129}}
+{"updated_at": "2026-12-29T00:24:24+09:00", "state": "watching", "watching": [], "next": [{"race": "川口1R", "close": "10:27"}, {"race": "川口2R", "close": "10:55"}, {"race": "川口3R", "close": "11:23"}], "stat": {"ok": 129}}
