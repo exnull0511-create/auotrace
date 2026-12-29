@@ -1,7 +1,9 @@
 {
- "checked_at": "2026-12-30T00:54:56+09:00",
+ "checked_at": "2026-12-30T01:20:30+09:00",
  "ok": true,
  "problems": [],
  "notes": [],
- "actions": []
+ "actions": [
+  "毎朝の収集を起動"
+ ]
 }
