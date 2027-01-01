@@ -1,1 +1,1 @@
-{"updated_at": "2027-01-01T12:56:56+09:00", "state": "watching", "watching": [{"race": "浜松6R", "close": "12:57"}, {"race": "浜松7R", "close": "13:27"}], "next": [{"race": "浜松6R", "close": "12:57"}, {"race": "浜松7R", "close": "13:27"}, {"race": "浜松8R", "close": "13:58"}], "stat": {"ok": 114}}
+{"updated_at": "2027-01-01T13:07:07+09:00", "state": "watching", "watching": [{"race": "浜松7R", "close": "13:27"}, {"race": "浜松8R", "close": "13:58"}], "next": [{"race": "浜松7R", "close": "13:27"}, {"race": "浜松8R", "close": "13:58"}, {"race": "浜松9R", "close": "14:31"}], "stat": {"ok": 119}}
